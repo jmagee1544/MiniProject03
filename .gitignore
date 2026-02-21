@@ -1,0 +1,5 @@
+denoise
+*.exe
+*.out
+output*.txt
+tests/denoise
